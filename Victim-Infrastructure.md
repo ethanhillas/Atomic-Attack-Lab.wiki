@@ -11,11 +11,11 @@ The windows domain is configured to mimick a production domain and is set up wit
 * Features: RSAT AD Admin Centre, AD Domain Services, DNS Server
 
 Domain Controller information:
-* Hostname: win-dc
+* Hostname: win-dc.atomic-attack.lab
 * IP: 10.0.2.5
 
 Member Server information: 
-* Hostname: win-ms
+* Hostname: win-ms.atomic-attack.lab
 * 10.0.2.6
 
 Domain users:
