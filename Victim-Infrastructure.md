@@ -9,7 +9,7 @@ The victim infrastructure contains several Windows-based resources in a Windows 
 The windows domain is configured to mimick a production domain and is set up with the following parameters:
 * Domain name: __atomic-attack.lab__
 * DNS: Domain Controller (conditional forward to AWS DNS)
-* NTP: AWS Time Service pre-configured in Windows AMI
+* NTP: AWS Time Service pre-configured in Windows AMI (Currently in UTC timezone)
 * Features: RSAT AD Admin Centre, AD Domain Services, DNS Server
 
 Domain Controller information:
