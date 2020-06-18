@@ -1,4 +1,4 @@
-## Welcome to the Atomic-Attack-Lab wiki!
+# Welcome to the Atomic-Attack-Lab wiki!
 
 This wiki is the home of all documentation, features, nuances, and idiosyncrasies related to Atomic Attack Lab.
 

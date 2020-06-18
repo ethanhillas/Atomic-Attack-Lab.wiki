@@ -1,4 +1,4 @@
-## Victim Infrastructure
+# Victim Infrastructure
 
 The victim infrastructure contains several Windows-based resources in a Windows domain, mimicking a small production deployment. The infrastructure contains the following servers: 
 * Domain Controller: Windows Server 2016 
@@ -12,21 +12,24 @@ The windows domain is configured to mimick a production domain and is set up wit
 * NTP: AWS Time Service pre-configured in Windows AMI (Currently in UTC timezone)
 * Features: RSAT AD Admin Centre, AD Domain Services, DNS Server
 
-Domain Controller information:
+__Windows Server 2016 (Domain Controller)__
 * Hostname: JARVIS
 * IP Address: 10.0.2.5
 
-Member Server information: 
+
+__Windows Server 2016 (Member)__
 * Hostname: Mark-XVI (Mark-16)
 * IP Address: 10.0.2.6
 
+__Windows Server 2012R2 (Member)__
 * Hostname: Mark-XII (Mark-12)
 * IP Address: 10.0.2.7
 
+__Windows Server 2019 (Member)__
 * Hostname: Mark-XIX (Mark-19)
 * IP Address: 10.0.2.8
 
-Domain users:
+__Domain users:__
 * (DA) atomic-attack\Administrator | Atom1cAtt&ckLab
 * atomic-attack\ansible | deployment_user_01234
 * atomic-attack\maveric | I feel the need3!
