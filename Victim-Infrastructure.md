@@ -5,17 +5,22 @@ The victim infrastructure contains several Windows-based resources in a Windows 
 * Member Server: Windows Server 2012R2
 * Member Server: Windows Server 2016
 * Member Server: Windows Server 2019
+* Red Hat Enterprise 7.1 
+* Ubuntu Bionic 18.04
 
-The windows domain is configured to mimick a production domain and is set up with the following parameters:
+
+## Windows
+
+
+The Windows Active Directory domain is configured to mimick a small production domain and is set up with the following parameters:
 * Domain name: __atomic-attack.lab__
-* DNS: Domain Controller (conditional forward to AWS DNS)
+* DNS: Domain Controller
 * NTP: AWS Time Service pre-configured in Windows AMI (Currently in UTC timezone)
 * Features: RSAT AD Admin Centre, AD Domain Services, DNS Server
 
 __Windows Server 2016 (Domain Controller)__
 * Hostname: JARVIS
 * IP Address: 10.0.2.5
-
 
 __Windows Server 2016 (Member)__
 * Hostname: Mark-XVI (Mark-16)
@@ -34,3 +39,17 @@ __Domain users:__
 * atomic-attack\ansible | deployment_user_01234
 * atomic-attack\maveric | I feel the need3!
 * atomic-attack\goose | the need for speed3!
+* atomic-attack\iceman | You can be my wingman anytime3!
+
+
+## Linux
+
+The two Linux servers are standalone Red Hat and Ubuntu servers. They are default AMIs and use default users and have default software. Password authentication is disabled by default on AMIs, certificate authentication is allowed.
+
+__Red Hat Enterprise Linux (RHEL) 7.1__
+* IP Address: 10.0.2.9
+* Default User: ec2-user
+
+__Ubuntu Bionic 18.04__
+* IP Address: 10.0.2.10
+* Default User: ubuntu
