@@ -6,4 +6,3 @@ The Atomic Attack Lab stemmed from a project my company undertook to evaluate th
 
 Next, I needed a way to fulfil our testing requirements. Our tests were centered around the [MITRE ATT&CK®](https://attack.mitre.org/) framework and were designed in a similar way to the [MITRE ATT&CK Evals](https://attackevals.mitre.org/). I settled on using Caldera as our automation framework because it seemed relatively simple to write operations using ATT&CK techniques. It also gave us a nice GUI to work with, lowering the barrier to entry for the less-accustomed.
 
-As the project continues, I will continue to update this wiki with our learnings and failures.

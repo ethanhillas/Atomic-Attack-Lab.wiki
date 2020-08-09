@@ -2,7 +2,7 @@
 
 Atomic Attack Lab consists of three infrastructure groups. Victim infrastructure, Attack infrastructure, and Public infrastructure.
 
-![High-Level Design](HLD2.jpg)
+![High-Level Design](HLD-designv1.2.jpg)
 
 ## Victim Infrastructure
 The resources in here will be the "victims" during attack simulations. The infrastructure is made up of a Windows domain, mimicking a small production deployment. Also, there are two linux servers.
