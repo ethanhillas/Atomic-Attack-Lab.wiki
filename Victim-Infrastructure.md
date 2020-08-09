@@ -18,6 +18,8 @@ The Windows Active Directory domain is configured to mimick a small production d
 * NTP: AWS Time Service pre-configured in Windows AMI (Currently in UTC timezone)
 * Features: RSAT AD Admin Centre, AD Domain Services, DNS Server
 
+Windows endpoints can be connected to via RDP using the Administrator, maveric or goose accounts. An active VPN connection is required before connecting via RDP.
+
 __Windows Server 2016 (Domain Controller)__
 * Hostname: JARVIS
 * IP Address: 10.0.2.5
@@ -46,10 +48,15 @@ __Domain users:__
 
 The two Linux servers are standalone Red Hat and Ubuntu servers. They are default AMIs and use default users and have default software. Password authentication is disabled by default on AMIs, certificate authentication is allowed.
 
+Servers can be connected to using ssh and the private key provided during the AAL setup process. An active VPN connection is required before connecting via SSH.
+
+`ssh -i <private_key> -o StrictHostKeyChecking=no <username>@<ipaddress>`
+
 __Red Hat Enterprise Linux (RHEL) 7.1__
 * IP Address: 10.0.2.9
-* Default User: ec2-user
+* Username: ec2-user
+
 
 __Ubuntu Bionic 18.04__
 * IP Address: 10.0.2.10
-* Default User: ubuntu
+* Username: ubuntu
